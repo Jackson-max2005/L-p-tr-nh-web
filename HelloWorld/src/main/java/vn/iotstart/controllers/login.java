@@ -14,7 +14,7 @@ public class login extends HttpServlet {
 
     @Override
     protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
-        resp.sendRedirect(req.getContextPath() + "/login.jsp"); // ví dụ trả về form login
+        resp.sendRedirect(req.getContextPath() + "/login.jsp");
     }
 
     @Override
