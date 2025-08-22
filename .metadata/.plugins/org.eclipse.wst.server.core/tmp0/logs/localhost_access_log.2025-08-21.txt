@@ -1,0 +1,5 @@
+127.0.0.1 - - [21/Aug/2025:17:01:49 +0700] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [21/Aug/2025:17:01:50 +0700] "GET /HelloWorld/HelloController HTTP/1.1" 200 22
+0:0:0:0:0:0:0:1 - - [21/Aug/2025:17:01:50 +0700] "GET /favicon.ico HTTP/1.1" 404 685
+0:0:0:0:0:0:0:1 - - [21/Aug/2025:17:03:29 +0700] "GET /HelloWorld/HelloController HTTP/1.1" 200 22
+0:0:0:0:0:0:0:1 - - [21/Aug/2025:17:03:40 +0700] "GET /HelloWorld/HelloController HTTP/1.1" 200 22
